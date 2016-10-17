@@ -7,11 +7,11 @@ To authenticate Udacity API requests, you need to get a session ID. This is acco
 
 **Required Parameters:**
 
-        _udacity _- (Dictionary) a dictionary containing a username/password pair used for authentication
+        udacity - (Dictionary) a dictionary containing a username/password pair used for authentication
 
-        _username _- (String) the username (email) for a Udacity student
+        username - (String) the username (email) for a Udacity student
 
-        _password _- (String) the password for a Udacity student
+        password - (String) the password for a Udacity student
 
 **Example Request:**
 ``` Swift
