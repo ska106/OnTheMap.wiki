@@ -1,5 +1,3 @@
-### Note: Information on this page is captured from the Udacity course.
-
 ## DELETEing a Session
 Once you get a session ID using Udacity's API, you should delete the session ID to "logout". This is accomplished by using Udacity’s session method:
 
