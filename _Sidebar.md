@@ -1,1 +1,1 @@
-### _**Note:**_ Information on this page is captured from the [Udacity](http://www.udacity.com) course.
+### _**Note:**_ Some information on this page has been replicated from the [Udacity](http://www.udacity.com) course.
