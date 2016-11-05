@@ -1,5 +1,3 @@
-### Note: Information on this page is captured from the Udacity course.
-
 ## GETting Public User Data
 The whole purpose of using Udacity's API is to retrieve some basic user information before posting data to Parse. This is accomplished by using Udacity’s user method:
 
