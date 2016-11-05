@@ -33,6 +33,7 @@ let task = session.dataTaskWithRequest(request) { data, response, error in
 task.resume()
 ```
 **Sample Response:**
+FOR ALL RESPONSES FROM THE UDACITY API, YOU WILL NEED TO SKIP THE FIRST 5 CHARACTERS OF THE RESPONSE. These characters are used for security purposes.
 
 ``` JSON
 {  
