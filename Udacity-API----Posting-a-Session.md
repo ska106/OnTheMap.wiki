@@ -1,5 +1,3 @@
-### Note: Information on this page is captured from the Udacity course.
-
 ## POSTing a Session
 To authenticate Udacity API requests, you need to get a session ID. This is accomplished by using Udacity’s session method:
 
