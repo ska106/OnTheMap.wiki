@@ -1,5 +1,5 @@
 ## What is Parse?
-Parse is a common solution used by mobile apps for persisting data in the cloud, and it is one of many alternatives to using Core Data. For "On the Map", you will be required to interact with the Parse API to access data about pin locations and links in the cloud.
+[Parse](http://parse.com/) is a common solution used by mobile apps for persisting data in the cloud, and it is one of many alternatives to using Core Data. For "On the Map", you will be required to interact with the Parse API to access data about pin locations and links in the cloud.
 
 ## Getting Started with Parse
 Parse, like many other API’s, treats data as objects. These objects are very similar to objects in Swift. For “On the Map”, you will be working with __StudentLocation__ objects.
