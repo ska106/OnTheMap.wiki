@@ -7,5 +7,11 @@ This application will have a map that shows information posted by other students
  * Postman : to test all REST API calls
  * Github : Source Version Control
 
+## Skills : 
+ * Accessing networkdata using Apple's loading framework.
+ * User authentication using 3rd party oAuth Principles.
+ * Creating responsive UI.
+ * Use Core Location and the MapKit framework to display annotated pins on a map.
+ 
 ## Screen Shots
 
