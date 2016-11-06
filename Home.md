@@ -4,7 +4,7 @@ This application will have a map that shows information posted by other students
 
 ## Tools used : 
  * xCode (v7.3.1) : to Compile iOS Swift code 
- * Postman : to invoke all REST API calls
+ * Postman : to test all REST API calls
  * Github : Source Version Control
 
 ## Screen Shots
