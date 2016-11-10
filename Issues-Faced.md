@@ -1,0 +1,2 @@
+`2016-11-10 13:26:22.515 OnTheMap[962:26364] App Transport Security has blocked a cleartext HTTP (http://) resource load since it is insecure. Temporary exceptions can be configured via your app's Info.plist file.
+Error has occurred when invoking the ParseClient to fetch StudentLocations.`
