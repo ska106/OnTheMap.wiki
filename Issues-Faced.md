@@ -7,7 +7,7 @@
 **ISSUE 2 :**
 Cannot make a UILabel as a hyper link.
 
-**SOLUTION** : Use a button instead.
+**SOLUTION** : Use a button instead.(REF: http://stackoverflow.com/questions/37598578/ios-swift-how-to-make-links-clicked-in-uilabel)
 
 ----
 
