@@ -17,7 +17,7 @@ This application will have a map that shows information posted by other students
 <table border="0">
 <tr>
   <td><b>Login Page</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30%" />
+      <img src="/ska106/OnTheMap/wiki/OTM_Login.png"  />
   </td>
 <td/>
 </tr>
