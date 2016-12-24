@@ -15,4 +15,4 @@ This application will have a map that shows information posted by other students
  
 ## Screen Shots
 
-[[OTM_Login.png]]{:height="36px" width="36px"}
+<img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=50% height=50%>
