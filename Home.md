@@ -17,16 +17,15 @@ This application will have a map that shows information posted by other students
 <table border="0">
 <tr>
   <td colspan="2"><b>Login Page</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_Login.png"  />
+      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30%" />
   </td>
-<td/>
 </tr>
 <tr>
   <td><b>Map View</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30%" />
+      <img src="/ska106/OnTheMap/wiki/OTM_MapView.png" width=30% height=30%" />
   
  <td><b>List View</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30%" />
+      <img src="/ska106/OnTheMap/wiki/OTM_ListView.png" width=30% height=30%" />
   </td>
 </tr>
 </table>
