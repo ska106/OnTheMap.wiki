@@ -22,10 +22,10 @@ This application will have a map that shows information posted by other students
 </tr>
 <tr>
   <td><b>Map View</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_MapView.png" width=30% height=30%" />
+      <img src="/ska106/OnTheMap/wiki/OTM_MapView.png" />
   
  <td><b>List View</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_ListView.png" width=30% height=30%" />
+      <img src="/ska106/OnTheMap/wiki/OTM_ListView.png" />
   </td>
 </tr>
 </table>
