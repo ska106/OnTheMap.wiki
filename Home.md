@@ -14,5 +14,11 @@ This application will have a map that shows information posted by other students
  * Use Core Location and the MapKit framework to display annotated pins on a map.
  
 ## Screen Shots
-
-<img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30% style="float: top;">Login Page</img>
+<table>
+<tr>
+<td>
+<b>Login Page</b>
+<img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30%" />
+</td>
+</tr>
+</table>
