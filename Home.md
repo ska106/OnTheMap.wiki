@@ -16,8 +16,8 @@ This application will have a map that shows information posted by other students
 ## Screen Shots
 <table border="0">
 <tr>
-  <td colspan="2"><b>Login Page</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=30% height=30%" />
+  <td colspan="2" align="center"><b>Login Page</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=50% height=70%" />
   </td>
 </tr>
 <tr>
@@ -26,6 +26,14 @@ This application will have a map that shows information posted by other students
   
  <td><b>List View</b><br/>
       <img src="/ska106/OnTheMap/wiki/OTM_ListView.png" />
+  </td>
+</tr>
+<tr>
+  <td><b>Post Info - Location</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_InfoPost1.png" />
+  
+ <td><b>Post Info - URL</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_InfoPost2.png" />
   </td>
 </tr>
 </table>
