@@ -14,29 +14,29 @@ This application will have a map that shows information posted by other students
  * Use Core Location and the MapKit framework to display annotated pins on a map.
 
 ## Sequence Diagram : 
-<img src="/ska106/OnTheMap/wiki/OTM_SequenceDiagram.png" />
+<img src="/ska106/OnTheMap/wiki/images/OTM_SequenceDiagram.png" />
 
 ## Screen Shots
 <table border="0">
 <tr>
   <td colspan="2" align="center"><b>Login Page</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=50% height=50%" />
+      <img src="/ska106/OnTheMap/wiki/images/OTM_Login.png" width=50% height=50%" />
   </td>
 </tr>
 <tr>
   <td><b>Map View</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_MapView.png" />
+      <img src="/ska106/OnTheMap/wiki/images/OTM_MapView.png" />
   
  <td><b>List View</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_ListView.png" />
+      <img src="/ska106/OnTheMap/wiki/images/OTM_ListView.png" />
   </td>
 </tr>
 <tr>
   <td><b>Post Info - Location</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_InfoPost1.png" />
+      <img src="/ska106/OnTheMap/wiki/images/OTM_InfoPost1.png" />
   
  <td><b>Post Info - URL</b><br/>
-      <img src="/ska106/OnTheMap/wiki/OTM_InfoPost2.png" />
+      <img src="/ska106/OnTheMap/wiki/images/OTM_InfoPost2.png" />
   </td>
 </tr>
 </table>
