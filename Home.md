@@ -14,7 +14,8 @@ This application will have a map that shows information posted by other students
  * Use Core Location and the MapKit framework to display annotated pins on a map.
 
 ## Sequence Diagram : 
- 
+[[OTM_SequenceDiagram.PNG]]
+
 ## Screen Shots
 <table border="0">
 <tr>
