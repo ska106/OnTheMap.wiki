@@ -12,6 +12,31 @@ This application will have a map that shows information posted by other students
  * User authentication using 3rd party oAuth Principles.
  * Creating responsive UI.
  * Use Core Location and the MapKit framework to display annotated pins on a map.
- 
-## Screen Shots
 
+## Sequence Diagram : 
+[[OTM_SequenceDiagram.PNG]]
+
+## Screen Shots
+<table border="0">
+<tr>
+  <td colspan="2" align="center"><b>Login Page</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_Login.png" width=50% height=50%" />
+  </td>
+</tr>
+<tr>
+  <td><b>Map View</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_MapView.png" />
+  
+ <td><b>List View</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_ListView.png" />
+  </td>
+</tr>
+<tr>
+  <td><b>Post Info - Location</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_InfoPost1.png" />
+  
+ <td><b>Post Info - URL</b><br/>
+      <img src="/ska106/OnTheMap/wiki/OTM_InfoPost2.png" />
+  </td>
+</tr>
+</table>
