@@ -12,6 +12,8 @@ This application will have a map that shows information posted by other students
  * User authentication using 3rd party oAuth Principles.
  * Creating responsive UI.
  * Use Core Location and the MapKit framework to display annotated pins on a map.
+
+## Sequence Diagram : 
  
 ## Screen Shots
 <table border="0">
